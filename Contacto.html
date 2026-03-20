@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Forest Ghost</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background-color:#0b0b0b;
+    color:#e0e0e0;
+    margin:0;
+    padding:0;
+}
+
+/* barra de navegación */
+nav{
+    background-color:#000;
+    padding:12px;
+    text-align:center;
+    border-bottom:2px solid #0077ff;
+}
+
+nav a{
+    color:#00aaff;
+    text-decoration:none;
+    margin:0 20px;
+    font-weight:bold;
+    letter-spacing:1px;
+    text-shadow:0 0 5px #0077ff;
+}
+
+nav a:hover{
+    color:white;
+    text-shadow:0 0 10px #00aaff, 0 0 20px #0077ff;
+}
+
+/* título */
+.titulo{
+    font-family:'Georgia', serif;
+    font-size:50px;
+    color:#00aaff;
+    text-align:center;
+    letter-spacing:4px;
+    text-shadow:
+        2px 2px 5px black,
+        0 0 10px #0077ff,
+        0 0 20px #00aaff;
+    margin-top:30px;
+}
+
+/* secciones */
+.seccion{
+    width:80%;
+    margin:auto;
+    margin-top:30px;
+    padding:20px;
+    background:#111;
+    border-left:4px solid #00aaff;
+    border-radius:8px;
+}
+
+/* subtítulos */
+h2{
+    color:#00aaff;
+    text-align:center;
+}
+
+/* formulario */
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    width:70%;
+    margin:auto;
+}
+
+input, textarea{
+    padding:12px;
+    border-radius:6px;
+    border:none;
+    background:#222;
+    color:#e0e0e0;
+    font-size:16px;
+}
+
+input::placeholder, textarea::placeholder{
+    color:#888;
+}
+
+input:focus, textarea:focus{
+    outline:2px solid #00aaff;
+}
+
+/* botón */
+button{
+    padding:12px;
+    background:#00aaff;
+    color:#000;
+    font-weight:bold;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background:#0077ff;
+    color:white;
+    box-shadow:0 0 15px #00aaff, 0 0 30px #0077ff;
+}
+
+/* ubicación y contacto extra */
+.contacto-info{
+    width:70%;
+    margin:auto;
+    margin-top:30px;
+    padding:20px;
+    background:#111;
+    border-left:4px solid #00aaff;
+    border-radius:8px;
+    text-align:center;
+}
+
+.contacto-info p{
+    margin:10px 0;
+    font-size:18px;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="Nosotros.html">Nosotros</a>
+<a href="Servicios.html">Servicios</a>
+<a href="Contacto.html">Contacto</a>
+<a href="Galeria.html">Galeria</a>
+<a href="Cálculos.html">Cálculos</a>
+</nav>
+
+
+<h1 class="titulo">Contacto</h1>
+
+<div class="seccion">
+<h2>Envíanos un mensaje</h2>
+<form>
+    <input type="text" placeholder="Nombre completo" required>
+    <input type="email" placeholder="Correo electrónico" required>
+    <textarea rows="5" placeholder="Tu mensaje..." required></textarea>
+    <button type="submit">Enviar</button>
+</form>
+</div>
+
+<div class="contacto-info">
+<h2>Información de contacto</h2>
+<p>📍 Dirección: Calle Ficticia 123, Ciudad Misteriosa</p>
+<p>📞 Teléfono: +34 123 456 789</p>
+<p>✉️ Email: contacto@forestghost.com</p>
+<p>🌐 Redes: <a href="#" style="color:#00aaff; text-decoration:none;">Instagram</a> | <a href="#" style="color:#00aaff; text-decoration:none;">Twitter</a> | <a href="#" style="color:#00aaff; text-decoration:none;">Facebook</a></p>
+</div>
+
+</body>
+</html>

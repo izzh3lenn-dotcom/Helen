@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Forest Ghost</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background-color:#0b0b0b;
+    color:#e0e0e0;
+    margin:0;
+    padding:0;
+}
+
+/* barra de navegación */
+nav{
+    background-color:#000;
+    padding:12px;
+    text-align:center;
+    border-bottom:2px solid #0077ff;
+}
+
+nav a{
+    color:#00aaff;
+    text-decoration:none;
+    margin:0 20px;
+    font-weight:bold;
+    letter-spacing:1px;
+    text-shadow:0 0 5px #0077ff;
+}
+
+nav a:hover{
+    color:white;
+    text-shadow:0 0 10px #00aaff, 0 0 20px #0077ff;
+}
+
+/* título */
+.titulo{
+    font-family:'Georgia', serif;
+    font-size:50px;
+    color:#00aaff;
+    text-align:center;
+    letter-spacing:4px;
+    text-shadow:
+        2px 2px 5px black,
+        0 0 10px #0077ff,
+        0 0 20px #00aaff;
+    margin-top:30px;
+}
+
+/* galería */
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:25px;
+    width:85%;
+    margin:auto;
+    margin-top:40px;
+}
+
+.galeria img{
+    width:100%;
+    border-radius:10px;
+    border:3px solid #00aaff;
+    box-shadow:0 0 15px #0077ff;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria img:hover{
+    transform: scale(1.05);
+    box-shadow:0 0 30px #00aaff, 0 0 60px #0077ff;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="Nosotros.html">Nosotros</a>
+<a href="Servicios.html">Servicios</a>
+<a href="Contacto.html">Contacto</a>
+<a href="Galeria.html">Galeria</a>
+<a href="Cálculos.html">Cálculos</a>
+</nav>
+
+<h1 class="titulo">Galeria</h1>
+
+<div class="galeria">
+    <img src="https://hotmart.s3.amazonaws.com/product_pictures/06c2406f-33a0-45fc-b988-7579f582de74/dd4396c329328da6ebcc110872347b77.jpg" alt="Bosque nocturno">
+    <img src="https://emerchantauthority.com/wp-content/uploads/2020/12/Firearm-Merchant-Processing_comp.jpg"Niebla misteriosa">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.0yAQc5RiKKVOCQp1qz1HlQHaE7?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Sombras y luces">
+    <img src="https://img.freepik.com/premium-photo/rifle-gun-dark-background_1059430-37049.jpg" alt="Escena de bosque oscuro">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.Q0dkVIMN4cUjO03QSCqAnQAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Niebla azul">
+     <img src="https://tse1.mm.bing.net/th/id/OIP.e3N1f15ISP0FYeWC8FR12AHaLJ?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Niebla azul">
+     <img src="https://tse4.mm.bing.net/th/id/OIP.K6QmuS4fhEjmZMPIHr4l2wHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Sombras y luces">
+</div>
+
+</body>
+</html>
